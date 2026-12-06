@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#190d18">
+  <meta name="description" content="A little universe made with love for Yashu — My Little Khazana.">
+  <title>My Little Khazana ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-top"><span>AN ARCHIVE OF AFFECTION</span><span>EST. IN MY HEART · ♡</span></div>
+      <div class="hero-center">
+        <p class="eyebrow reveal">A LITTLE SOMETHING, JUST FOR YOU</p>
+        <div class="tiny-star">✦</div>
+        <h1 class="hero-title reveal">My Little<br><em>Khazana</em></h1>
+        <p class="hero-sub reveal">For Yashu — my favourite kind of magic.</p>
+        <button class="enter-button reveal" id="enterBtn"><span>ENTER OUR LITTLE WORLD</span><b>↗</b></button>
+        <p class="scroll-note">MADE WITH ALL MY LOVE <span>♡</span></p>
+      </div>
+      <div class="hero-bottom"><span>01 / A LOVE LETTER IN MANY LITTLE PIECES</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="intro section-pad" id="scrapbook">
+      <div class="section-kicker">CHAPTER I <span>·</span> THE GIRL WHO FEELS LIKE HOME</div>
+      <p class="intro-line">Some people become a part of your story.</p>
+      <h2 class="intro-title">You became my <em>favourite chapter.</em></h2>
+      <p class="intro-copy">Ten little windows into a feeling I could never fit into just one sentence. Every picture has a tiny piece of my heart tucked beside it.</p>
+      <div class="ornament">✳　♡　✳</div>
+    </section>
+
+    <section class="memories section-pad">
+      <div class="memories-head">
+        <div><div class="section-kicker">CHAPTER II <span>·</span> TEN LITTLE TREASURES</div><h2>Collected moments,<br><em>infinite feelings.</em></h2></div>
+        <p class="side-note">A gallery of the girl<br>who makes ordinary days glow.</p>
+      </div>
+      <div class="memory-grid" id="memoryGrid"></div>
+    </section>
+
+    <section class="interlude">
+      <span class="interlude-star">✧</span>
+      <p>“If I could keep one feeling<br>in a little glass bottle,</p>
+      <h2>it would be <em>you.</em></h2>
+      <span class="interlude-caption">A THOUGHT I KEEP COMING BACK TO</span>
+    </section>
+
+    <section class="letter-section section-pad" id="letter">
+      <div class="section-kicker">CHAPTER III <span>·</span> SOMETHING FROM MY HEART</div>
+      <p class="letter-tease">There's one more thing I want you to see...</p>
+      <button class="envelope-stage" id="openEnvelope" aria-label="Open your letter">
+        <div class="envelope-glow"></div>
+        <div class="envelope">
+          <div class="letter-paper"><span>For my Yashu</span><i>♡</i></div>
+          <div class="env-back"></div>
+          <div class="env-left"></div><div class="env-right"></div>
+          <div class="env-flap"></div>
+          <div class="wax-seal">Y</div>
+          <div class="bloom" aria-hidden="true">✿</div>
+        </div>
+        <span class="envelope-hint">TAP TO OPEN YOUR LETTER</span>
+      </button>
+      <article class="love-letter" id="loveLetter" aria-hidden="true">
+        <div class="letter-topline">A LETTER FOR MY LITTLE KHAZANA <span>♡</span></div>
+        <h2>My dearest Yashu,</h2>
+        <p>Sometimes I wish I could pause a moment, hold it gently in my hands, and show you just how beautiful you make my world feel. You have this way of turning the simplest little things into memories I want to keep forever.</p>
+        <p>I hope you never forget how precious you are to me. Not just on the easy days, not just when everything is perfect, but on the quiet days too — when you need a little extra love, a little patience, or simply someone to remind you that you matter.</p>
+        <p>Thank you for being you. For the smiles, the tiny moments, the silly conversations, and all the things that make you unmistakably Yashu. If my heart had a favourite place, it would always find its way to you.</p>
+        <p class="letter-signoff">Forever keeping you close,<br><em>your person ♡</em></p>
+        <div class="letter-footer">ENDLESSLY, SOFTLY, ALWAYS.</div>
+      </article>
+    </section>
+
+    <section class="secret-section section-pad" id="secret">
+      <div class="secret-orbit">✧</div>
+      <div class="section-kicker">CHAPTER IV <span>·</span> A TINY SECRET</div>
+      <h2>One last little<br><em>treasure awaits.</em></h2>
+      <p class="secret-copy">Some words are tucked away just for you.<br>Use our little secret code to find them.</p>
+      <div class="lock-card" id="lockCard">
+        <div class="lock-icon">♧</div>
+        <label for="passcode">OUR SECRET PASSCODE</label>
+        <div class="password-row"><input id="passcode" type="password" inputmode="numeric" maxlength="8" placeholder="••••••••" autocomplete="off"><button id="unlockBtn">UNLOCK ↗</button></div>
+        <p class="error" id="errorMsg" aria-live="polite"></p>
+      </div>
+      <article class="thai-reveal" id="thaiReveal" aria-hidden="true">
+        <div class="thai-flower">❀</div>
+        <p class="thai-label">A LITTLE MESSAGE, IN THAI</p>
+        <h3 lang="th">คุณคือสมบัติที่ล้ำค่าที่สุดในหัวใจของฉัน</h3>
+        <p lang="th">ไม่ว่าวันไหน ๆ ฉันก็ยังเลือกคุณเสมอ</p>
+        <div class="thai-divider">♡　✧　♡</div>
+        <p class="thai-translation">“You are the most precious treasure in my heart.<br>No matter what day it is, I will always choose you.”</p>
+        <span class="thai-sign">ด้วยรักเสมอ ♡</span>
+      </article>
+    </section>
+
+    <footer><div class="footer-star">✧</div><p>THIS LITTLE UNIVERSE WAS MADE FOR YASHU</p><h2>My Little <em>Khazana.</em></h2><span>AND IT WILL ALWAYS BE YOURS · ♡</span></footer>
+  </main>
+
+  <audio id="bgMusic" src="assets/our-song.mp3" loop preload="none"></audio>
+  <button class="music-toggle" id="musicToggle" aria-label="Toggle background music"><span class="music-bars"><i></i><i></i><i></i><i></i></span><span id="musicLabel">MUSIC OFF</span></button>
+  <div class="toast" id="toast">Add your song as <b>assets/our-song.mp3</b> ♡</div>
+  <script src="script.js"></script>
+</body>
+</html>
